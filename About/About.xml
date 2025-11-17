@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <packageId>wr.Insulated.VanillaExpanded.VARME</packageId>
+    <modVersion>0.1</modVersion>
+    <name>Insulated Armor for Vanilla Armour Expanded</name>
+    <author>wuphonsreach</author>
+    <url>https://github.com/WuphonsReach/rimworld-VARME-InsulatedArmor</url>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modDependencies>
+        <!--<li>VanillaExpanded.VARME</li>-->
+        <li>
+            <packageId>VanillaExpanded.VARME</packageId>
+            <displayName>Vanilla Armour Expanded</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/1814988282</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.VARME</li>
+    </loadAfter>
+    <description>
+Create stuffed versions of Vanilla Armour Expanded items for better temperature regulation.  The base material is fixed at steel, but you can stuff with other fabric to improve insulation.
+
+- light steel plate armor
+    </description>
+</ModMetaData>
