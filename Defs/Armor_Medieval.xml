@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- +++++ Light Plate Armor +++++ -->
+	<ThingDef ParentName="ApparelMakeableBase">
+		<defName>InsulatedSteel_VAE_Apparel_LightPlateArmor</defName>
+		<label>insulated steel light plate armor</label>
+		<description>Overlapping solid plates of steel armor covering the chest and shoulders.  Stuffable with fabric for extra insulation against temperature extremes.</description>
+		<graphicData>
+			<texPath>Things/Apparel/LightPlateArmor/LightPlateArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<techLevel>Medieval</techLevel>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>1</generateCommonality>
+		<costStuffCount>45</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+		</stuffCategories>
+		<costList>
+            <Steel>130</Steel>
+        </costList>
+		<statBases>
+			<MaxHitPoints>230</MaxHitPoints>
+			<WorkToMake>18000</WorkToMake>
+			<Mass>12</Mass>
+			<ArmorRating_Sharp>0.78</ArmorRating_Sharp>
+      		<ArmorRating_Blunt>0.42</ArmorRating_Blunt>
+      		<ArmorRating_Heat>0.44</ArmorRating_Heat>
+			<StuffEffectMultiplierArmor>0.1</StuffEffectMultiplierArmor>
+			<Insulation_Cold>5.0</Insulation_Cold>
+			<Insulation_Heat>5.0</Insulation_Heat>
+			<StuffEffectMultiplierInsulation_Cold>0.7</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.5</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>10</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<thingCategories Inherit='False'>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/LightPlateArmor/LightPlateArmor</wornGraphicPath>
+			<layers>
+				<li>Shell</li>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>MedievalMilitary</li>
+				<li>MedievalArmorDecent</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>PlateArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>ElectricSmithy</li>
+				<li>FueledSmithy</li>
+			</recipeUsers>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+		<tradeTags>
+			<li>Armor</li>
+		</tradeTags>
+	</ThingDef>
+</Defs>
